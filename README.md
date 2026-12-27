@@ -1,71 +1,149 @@
-text
-╦  ╦╔╗ ╦═╗╔═╗╦═╗╦ ╦  ╔╦╗╔═╗╔╗╔╔═╗╔═╗╔═╗╔╦╗╔═╗╔╗╔╔╦╗  ╔═╗╦ ╦╔═╗╔╦╗╔═╗╔╦╗
-║  ║╠╩╗╠╦╝╠═╣╠╦╝╚╦╝  ║║║╠═╣║║║╠═╣║ ╦║╣ ║║║║╣ ║║║ ║   ╚═╗╚╦╝╚═╗ ║ ║╣ ║║║
-╩═╝╩╚═╝╩╚═╩ ╩╩╚═ ╩   ╩ ╩╩ ╩╝╚╝╩ ╩╚═╝╚═╝╩ ╩╚═╝╝╚╝ ╩   ╚═╝ ╩ ╚═╝ ╩ ╚═╝╩ ╩
-Use code with caution.
 
-Book Catalog · Member Directory · Issue & Return · Fine Tracking
+# 📚 3D LIBRARY MANAGEMENT SYSTEM
 
+<div align="center">
 
-Isometric 3D Stack
+# 📖 LIBRARY MANAGEMENT SYSTEM
 
-Show Code
-Download diagram SVG
+### Book Catalog · Member Directory · Issue & Return · Fine Tracking
 
-Overview
+![Library](https://img.shields.io/badge/Project-Library%20Management-blueviolet?style=for-the-badge&logo=bookstack)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
 
-Library Management System keeps book inventory, member records, checkouts, and late-fee tracking organized in one place instead of scattered spreadsheets or paper registers.
+</div>
 
-3D Module Cubes
+---
 
-Show Code
-Download diagram SVG
+## 🏛️ 3D System Architecture
 
-Module	Core Actions	Purpose
-Book Catalog
-	Add, edit, search, remove titles	Keeps shelf availability accurate
-Member Desk
-	Register readers and view borrowing history	Speeds up check-in and check-out
-Issue & Return
-	Log borrowed books, due dates, and returns	Prevents duplicate checkouts
-Fine Tracking
-	Flag overdue returns and calculate late fees	Simplifies follow-ups
-Quick Search
-	Filter by book ID, title, author, or category	Cuts lookup time
+<div align="center">
 
-3D Module CubesExport to Sheets
+```text
+                 📚 LIBRARY MANAGEMENT SYSTEM
+                            |
+              ╔═════════════╧═════════════╗
+              ║                           ║
+        📘 BOOK CATALOG              👥 MEMBER DESK
+              ║                           ║
+        Add / Update                 Register Members
+        Search / Delete              Member Records
+              ║                           ║
+              ╚═════════════╤═════════════╝
+                            |
+                 ╔══════════╧══════════╗
+                 ║                     ║
+           📤 ISSUE & RETURN      💰 FINE TRACKING
+                 ║                     ║
+           Issue Books             Late Fees
+           Return Books            Overdue Books
+                 ║                     ║
+                 ╚══════════╤══════════╝
+                            |
+                     🔍 QUICK SEARCH
+```
 
-Project Structure
+</div>
 
-Show Code
-Download diagram SVG
-(Update these folder names to match the files in your local folder.)
+## 🚀 Overview
 
-Getting Started
+The **Library Management System** is designed to manage library activities digitally. It helps maintain book inventory, member records, book issue and return details, and fine calculations in one organized system.
 
+## 🧊 3D Module Cubes
 
-1. Clone the repository
+| Module | Core Actions | Purpose |
+|---|---|---|
+| 📘 Book Catalog | Add, Edit, Search, Delete | Manage book inventory |
+| 👥 Member Desk | Register and View Members | Manage member records |
+| 📤 Issue & Return | Issue and Return Books | Track borrowed books |
+| 💰 Fine Tracking | Calculate Late Fees | Manage overdue books |
+| 🔍 Quick Search | Search Books | Find books quickly |
 
-bash
+## ⚙️ Main Features
+
+- 📚 Add and manage books.
+- 👥 Register and manage library members.
+- 📤 Issue books to members.
+- 📥 Record returned books.
+- 💰 Calculate late return fines.
+- 🔍 Search books by title, author, ID, or category.
+- 📊 Maintain organized library records.
+
+## 🗂️ Project Structure
+
+```text
+LibraryManagementSystem/
+│
+├── 📁 database/
+│   └── database.sql
+│
+├── 📁 modules/
+│   ├── book_catalog.py
+│   ├── member_desk.py
+│   ├── issue_return.py
+│   └── fine_tracking.py
+│
+├── 📁 images/
+│
+├── main.py
+├── README.md
+└── requirements.txt
+```
+
+*Update the folder and file names according to your actual project.*
+
+## 🛠️ Technologies Used
+
+- Python
+- MySQL
+- SQL
+- VS Code
+
+## ▶️ Getting Started
+
+### 1. Clone Repository
+
+```bash
 git clone https://github.com/utkarshapatil-09/LibraryManagementSystem.git
+```
+
+### 2. Open Project Folder
+
+```bash
 cd LibraryManagementSystem
-Use code with caution.
+```
 
-2. Run the project
+### 3. Run Project
 
-Swap <your-run-command> for the command matching your language (for example python main.py, javac Main.java && java Main, or npm install && npm start):
-bash
-<your-run-command>
-Use code with caution.
+```bash
+python main.py
+```
 
-Roadmap
+## 🗺️ Future Enhancements
 
-• [x] Initialize repository and 3D README
-• [ ] Push full application source files
-• [ ] Add sample catalog data and screenshots
-• [ ] Add role-based admin and member login
-• [ ] Export inventory and overdue reports to CSV
+- [x] Initialize project repository.
+- [x] Create 3D-style README design.
+- [ ] Complete application source code.
+- [ ] Add sample book catalog data.
+- [ ] Add admin and member login.
+- [ ] Generate inventory reports.
+- [ ] Add graphical user interface.
 
-Author
+## 👩‍💻 Author
 
-utkarshapatil-09 · utkarshapatil733@gmail.com
+**Utkarsha Kailas Patil**
+
+MCA Student | Python & MySQL Developer
+
+GitHub: [utkarshapatil-09](https://github.com/utkarshapatil-09)
+
+Email: utkarshapatil733@gmail.com
+
+---
+
+<div align="center">
+
+### ⭐ Thank You for Visiting!
+
+**Library Management System – Making Library Management Smarter 📚**
+
+</div>
