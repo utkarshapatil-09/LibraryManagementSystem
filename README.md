@@ -1,5 +1,5 @@
 
-# 📚 3D LIBRARY MANAGEMENT SYSTEM
+# 📚LIBRARY MANAGEMENT SYSTEM
 
 <div align="center">
 
