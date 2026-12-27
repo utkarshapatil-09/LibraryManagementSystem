@@ -1,169 +1,71 @@
-📚 Library Management System
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,50:243B55,100:4776E6&height=200&section=header&text=LIBRARY%20MANAGEMENT%20SYSTEM&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Smart%20Book%20%7C%20Member%20%7C%20Borrowing%20Management&descAlignY=70&descSize=15" width="100%" />
-
-🚀 Manage Books. Organize Members. Simplify Libraries.
-
-<p>
-<img src="https://img.shields.io/badge/Project-Library%20Management-blueviolet?style=for-the-badge&logo=bookstack&logoColor=white"/>
-<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Platform-Desktop%20%2F%20Web-blue?style=for-the-badge"/>
-</p>
-
-<p>
-A smart and organized solution for managing library operations, book records, member profiles, issue and return activities, and fine tracking.
-</p>
-
-</div>
-
-🌟 Overview
-
-The Library Management System is designed to simplify and modernize traditional library operations.
-
-It provides a centralized platform to manage book inventories, maintain member records, track borrowing activities, and handle overdue fines efficiently.
-
-With an organized interface and structured management features, librarians can reduce manual work, improve accuracy, and deliver a better experience to readers.
-
-✨ Key Features
-Module	Description	Benefit
-📚 Book Catalog	Add, update, search, and delete book records.	Accurate inventory management
-👥 Member Directory	Register members and maintain profiles.	Easy member management
-🔄 Issue & Return	Track borrowed books, due dates, and returns.	Organized borrowing process
-💰 Fine Tracking	Identify overdue books and calculate late fees.	Better overdue management
-🔍 Quick Search	Search books by ID, title, author, or category.	Faster book discovery
-📊 Record Management	Maintain organized library information.	Improved efficiency
-🏗️ System Architecture
-
-<div align="center">
-
-mermaid
-flowchart TD
-    A["👤 User / Librarian"] --> B["🖥️ Library Management System"]
-    B --> C["📚 Book Management"]
-    B --> D["👥 Member Management"]
-    B --> E["🔄 Issue & Return"]
-    B --> F["💰 Fine Management"]
-    C --> G[("🗄️ Database")]
-    D --> G
-    E --> G
-    F --> G
-    G --> H["📊 Library Records"]
-
-
-</div>
-
-📂 Project Structure
 text
-LibraryManagementSystem/
-│
-├── 📁 assets/
-│   ├── screenshots/
-│   └── diagrams/
-│
-├── 📁 src/
-│   ├── BookManagement
-│   ├── MemberManagement
-│   ├── IssueReturn
-│   └── FineManagement
-│
-├── 📁 database/
-│   └── library_database
-│
-├── 📄 README.md
-├── 📄 .gitignore
-└── 📄 LICENSE
+╦  ╦╔╗ ╦═╗╔═╗╦═╗╦ ╦  ╔╦╗╔═╗╔╗╔╔═╗╔═╗╔═╗╔╦╗╔═╗╔╗╔╔╦╗  ╔═╗╦ ╦╔═╗╔╦╗╔═╗╔╦╗
+║  ║╠╩╗╠╦╝╠═╣╠╦╝╚╦╝  ║║║╠═╣║║║╠═╣║ ╦║╣ ║║║║╣ ║║║ ║   ╚═╗╚╦╝╚═╗ ║ ║╣ ║║║
+╩═╝╩╚═╝╩╚═╩ ╩╩╚═ ╩   ╩ ╩╩ ╩╝╚╝╩ ╩╚═╝╚═╝╩ ╩╚═╝╝╚╝ ╩   ╚═╝ ╩ ╚═╝ ╩ ╚═╝╩ ╩
+Use code with caution.
 
-Note: Update the folder and file names according to your actual project structure.
-⚙️ Getting Started
+Book Catalog · Member Directory · Issue & Return · Fine Tracking
 
-Follow these steps to download and run the project.
 
-1️⃣ Clone the Repository
+Isometric 3D Stack
+
+Show Code
+Download diagram SVG
+
+Overview
+
+Library Management System keeps book inventory, member records, checkouts, and late-fee tracking organized in one place instead of scattered spreadsheets or paper registers.
+
+3D Module Cubes
+
+Show Code
+Download diagram SVG
+
+Module	Core Actions	Purpose
+Book Catalog
+	Add, edit, search, remove titles	Keeps shelf availability accurate
+Member Desk
+	Register readers and view borrowing history	Speeds up check-in and check-out
+Issue & Return
+	Log borrowed books, due dates, and returns	Prevents duplicate checkouts
+Fine Tracking
+	Flag overdue returns and calculate late fees	Simplifies follow-ups
+Quick Search
+	Filter by book ID, title, author, or category	Cuts lookup time
+
+3D Module CubesExport to Sheets
+
+Project Structure
+
+Show Code
+Download diagram SVG
+(Update these folder names to match the files in your local folder.)
+
+Getting Started
+
+
+1. Clone the repository
+
 bash
 git clone https://github.com/utkarshapatil-09/LibraryManagementSystem.git
-
-2️⃣ Navigate to Project Directory
-bash
 cd LibraryManagementSystem
+Use code with caution.
 
-3️⃣ Install Dependencies
+2. Run the project
 
-Replace this step with the installation command required by your technology stack.
-
-4️⃣ Run the Project
-
-Use the appropriate command for your programming language.
-
+Swap <your-run-command> for the command matching your language (for example python main.py, javac Main.java && java Main, or npm install && npm start):
 bash
-# Python
-python main.py
+<your-run-command>
+Use code with caution.
 
-# Java
-javac Main.java
-java Main
+Roadmap
 
-# Node.js
-npm install
-npm start
+• [x] Initialize repository and 3D README
+• [ ] Push full application source files
+• [ ] Add sample catalog data and screenshots
+• [ ] Add role-based admin and member login
+• [ ] Export inventory and overdue reports to CSV
 
-🖥️ Usage Walkthrough
-Manage Books: Add new books and update existing records.
-Manage Members: Register readers and maintain member information.
-Issue Books: Assign available books to registered members.
-Return Books: Update borrowing records when books are returned.
-Track Fines: Identify overdue books and calculate applicable fines.
-Search Records: Quickly find books and member information.
-🛣️ Project Roadmap
-Initialize GitHub repository.
-Create project documentation.
-Add sample datasets.
-Add application screenshots.
-Implement admin and member authentication.
-Add role-based access control.
-Generate inventory and overdue reports.
-Add CSV export functionality.
-Improve dashboard and user interface.
-📸 Screenshots
+Author
 
-Add your actual project screenshots here:
-
-<div align="center">
-
-Dashboard	Book Management
-Add dashboard screenshot here	Add book management screenshot here
-Member Management	Issue & Return
-Add member screenshot here	Add issue/return screenshot here
-
-</div>
-
-👨‍💻 Author
-
-<div align="center">
-
-Utkarsh Patil
-
-Developer | Library Management System
-
-<a href="https://github.com/utkarshapatil-09">
-<img src="https://img.shields.io/badge/GitHub-utkarshapatil--09-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
-
-⭐ Support
-
-If you find this project useful, please consider giving it a ⭐ on GitHub.
-
-Your support motivates further improvements and development!
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=120&section=footer"/>
-
-📚 Smart Library Management | Efficient Book Management
-
-Made with ❤️ by Utkarsh Patil
-
-</div>
+utkarshapatil-09 · utkarshapatil733@gmail.com
